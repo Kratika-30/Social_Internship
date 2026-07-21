@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MakerHive | Discover Handmade Treasures</title>
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/products.css">
+    <link rel="stylesheet" href="css/artisans.css">
+    <link rel="stylesheet" href="css/features.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/testimonials.css">
+    <link rel="stylesheet" href="css/newsletter.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/categories.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header" id="header">
+
+        <div class="container">
+
+            <nav class="navbar">
+
+                <!-- Logo -->
+
+                <a href="#" class="logo">
+
+                    <span class="logo-icon">✦</span>
+
+                    <span>MakerHive</span>
+
+                </a>
+
+                <!-- Navigation Links -->
+
+                <ul class="nav-menu">
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="products.html">Explore</a></li>
+
+                    <li><a href="artisan.html">Artisans</a></li>
+
+                    <li><a href="#categories">Categories</a></li>
+
+                    <li><a href="about.html">About</a></li>
+
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+
+                <!-- Right Side -->
+
+                <div class="nav-right">
+
+                    <!-- Search -->
+
+                    <a href="products.html" class="icon-button" aria-label="Search">
+
+    <svg viewBox="0 0 24 24">
+
+        <circle cx="11" cy="11" r="7"></circle>
+
+        <line x1="16.5" y1="16.5"
+              x2="22"
+              y2="22"></line>
+
+    </svg>
+
+</a>
+
+                    <!-- Wishlist -->
+
+                    <a href="wishlist.html" id="wishlistLink" class="icon-button" aria-label="Wishlist">
+
+                        <svg viewBox="0 0 24 24">
+
+                            <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8
+                            0L12 5.6l-1-1a5.5 5.5 0 0
+                            0-7.8 7.8l1 1L12 21l7.8-7.6
+                            1-1a5.5 5.5 0 0 0 0-7.8z"/>
+
+                        </svg>
+
+                    </a>
+
+                    <!-- Cart -->
+
+                    <!-- Cart -->
+
+<a href="cart.html" id="cartLink" class="icon-button" aria-label="Shopping Cart">
+
+    <svg viewBox="0 0 24 24">
+
+        <circle cx="9" cy="20" r="1"></circle>
+
+        <circle cx="18" cy="20" r="1"></circle>
+
+        <path d="M2 2h3l2.5 13h11.5l2-9H6"></path>
+
+    </svg>
+
+</a>
+            <!-- Sign In -->
+
+<a href="signin.html" id="signinBtn" class="signin-btn">Sign In</a>
+
+                    <!-- Hamburger -->
+
+                    <button class="hamburger" aria-label="Open Menu">
+
+                        <span></span>
+
+                        <span></span>
+
+                        <span></span>
+
+                    </button>
+
+                </div>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <!-- Hero section will be added in the next phase -->
+
+    <section class="hero">
+
+    <div class="container hero-container">
+
+        <div class="hero-content">
+
+            <p class="hero-tag">
+                ✨ Supporting Local Artisans
+            </p>
+
+            <h1>
+                Discover Beautiful Handmade
+                Products Crafted With Passion
+            </h1>
+
+            <p class="hero-description">
+
+                MakerHive connects talented local artisans and
+                small businesses with customers who appreciate
+                authentic handmade creations.
+
+            </p>
+
+            <div class="hero-search">
+
+    <input
+        type="text"
+        id="heroSearch"
+        placeholder="🔍 Search handmade products, artisans or categories...">
+
+    <button id="searchBtn">
+        Search
+    </button>
+
+</div>
+
+            <div class="hero-buttons">
+
+                <a href="products.html" class="primary-btn">
+                    Explore Products
+                </a>
+
+                <a href="seller.html" class="secondary-btn">
+                    Become a Seller
+                </a>
+
+            </div>
+
+            <div class="hero-stats">
+
+                <div class="stat">
+
+                    <h3>500+</h3>
+
+                    <p>Artisans</p>
+
+                </div>
+
+                <div class="stat">
+
+                    <h3>5K+</h3>
+
+                    <p>Products</p>
+
+                </div>
+
+                <div class="stat">
+
+                    <h3>100+</h3>
+
+                    <p>Cities</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+                src="assets/images/hero-placeholder.jpg"
+                alt="Handmade craft products">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FEATURED CATEGORIES ================= -->
+
+<section class="categories" id="categories">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <h2>Explore Categories</h2>
+
+            <p>
+                Browse unique handmade collections created by talented artisans
+                across India.
+            </p>
+
+        </div>
+
+        <div class="category-grid">
+
+            <div class="category-card">
+
+                <img src="assets/icons/pottery.png" alt="Pottery">
+
+                <h3>Pottery</h3>
+
+                <p>Clay pots, ceramics and handcrafted decor.</p>
+
+            </div>
+
+            <div class="category-card">
+
+                <img src="assets/icons/textiles.png" alt="Textiles">
+
+                <h3>Textiles</h3>
+
+                <p>Handwoven fabrics, shawls and traditional clothing.</p>
+
+            </div>
+
+            <div class="category-card">
+
+                <img src="assets/icons/jewellery.png" alt="Jewellery">
+
+                <h3>Jewellery</h3>
+
+                <p>Handmade jewellery crafted with traditional techniques.</p>
+
+            </div>
+
+            <div class="category-card">
+
+                <img src="assets/icons/paintings.png" alt="Paintings">
+
+                <h3>Paintings</h3>
+
+                <p>Original paintings and folk art from local artists.</p>
+
+            </div>
+
+            <div class="category-card">
+
+                <img src="assets/icons/woodcraft.png" alt="Woodcraft">
+
+                <h3>Woodcraft</h3>
+
+                <p>Beautiful wooden carvings and furniture.</p>
+
+            </div>
+
+            <div class="category-card">
+
+                <img src="assets/icons/home-decor.png" alt="Home Decor">
+
+                <h3>Home Decor</h3>
+
+                <p>Decorative handmade items to brighten every home.</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+    <!-- JavaScript -->
+<!-- ================= FEATURED PRODUCTS ================= -->
+
+<section class="products">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <h2>Featured Products</h2>
+
+            <p>
+                Discover some of our most loved handmade products from talented
+                artisans across India.
+            </p>
+
+        </div>
+
+        <div class="product-grid">
+
+            <!-- Product 1 -->
+
+            <div class="product-card">
+
+                <span class="product-badge">
+                    Bestseller
+                </span>
+
+                <img src="assets/images/product1.jpg"
+                    alt="Clay Pot">
+
+                <div class="product-content">
+
+                    <h3>Handmade Clay Pot</h3>
+
+                    <p class="artisan-name">
+                        By Priya Crafts
+                    </p>
+
+                    <div class="rating">
+
+                        ★★★★★
+
+                    </div>
+
+                    <div class="product-footer">
+
+                        <span class="price">
+
+                            ₹899
+
+                        </span>
+
+                        <button
+class="cart-btn"
+data-name="Clay Pot"
+data-price="899"
+data-image="assets/images/product1.jpg">
+
+Add to Cart
+
+</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 2 -->
+
+            <div class="product-card">
+
+                <span class="product-badge">
+
+                    New
+
+                </span>
+
+                <img src="assets/images/product2.jpg"
+                    alt="Wooden Bowl">
+
+                <div class="product-content">
+
+                    <h3>Wooden Bowl</h3>
+
+                    <p class="artisan-name">
+
+                        By Sharma Woodworks
+
+                    </p>
+
+                    <div class="rating">
+
+                        ★★★★☆
+
+                    </div>
+
+                    <div class="product-footer">
+
+                        <span class="price">
+
+                            ₹650
+
+                        </span>
+
+                        <button
+class="cart-btn"
+data-name="Wooden Bowl"
+data-price="650"
+data-image="assets/images/product2.jpg">
+
+Add to Cart
+
+</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 3 -->
+
+            <div class="product-card">
+
+                <img src="assets/images/product3.jpg"
+                    alt="Painting">
+
+                <div class="product-content">
+
+                    <h3>Traditional Painting</h3>
+
+                    <p class="artisan-name">
+
+                        By Folk Arts Studio
+
+                    </p>
+
+                    <div class="rating">
+
+                        ★★★★★
+
+                    </div>
+
+                    <div class="product-footer">
+
+                        <span class="price">
+
+                            ₹1,499
+
+                        </span>
+
+                        <button
+class="cart-btn"
+data-name="Traditional Painting"
+data-price="1499"
+data-image="assets/images/product3.jpg">
+
+Add to Cart
+
+</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 4 -->
+
+            <div class="product-card">
+
+                <img src="assets/images/product4.jpg"
+                    alt="Handwoven Shawl">
+
+                <div class="product-content">
+
+                    <h3>Handwoven Shawl</h3>
+
+                    <p class="artisan-name">
+
+                        By Heritage Looms
+
+                    </p>
+
+                    <div class="rating">
+
+                        ★★★★☆
+
+                    </div>
+
+                    <div class="product-footer">
+
+                        <span class="price">
+
+                            ₹1,250
+
+                        </span>
+
+                        <button
+class="cart-btn"
+data-name="Handwoven Shawl"
+data-price="1250"
+data-image="assets/images/product4.jpg">
+
+Add to Cart
+
+</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FEATURED ARTISANS ================= -->
+
+<section class="artisans">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <h2>Meet Our Artisans</h2>
+
+            <p>
+                Every product has a story. Meet the talented artisans who keep
+                traditional craftsmanship alive.
+            </p>
+
+        </div>
+
+        <div class="artisan-grid">
+
+            <div class="artisan-card">
+
+                <img src="assets/images/artisan1.jpg" alt="Priya Sharma">
+
+                <h3>Priya Sharma</h3>
+
+                <p class="craft">Pottery Artist</p>
+
+                <p class="location">📍 Jaipur, Rajasthan</p>
+
+                <a href="artisan.html" class="view-btn">
+                    View Profile
+                </a>
+
+            </div>
+
+            <div class="artisan-card">
+
+                <img src="assets/images/artisan2.jpg" alt="Amit Verma">
+
+                <h3>Amit Verma</h3>
+
+                <p class="craft">Wood Craftsman</p>
+
+                <p class="location">📍 Saharanpur, Uttar Pradesh</p>
+
+                <a href="artisan.html" class="view-btn">
+                    View Profile
+                </a>
+
+            </div>
+
+            <div class="artisan-card">
+
+                <img src="assets/images/artisan3.jpg" alt="Neha Patel">
+
+                <h3>Neha Patel</h3>
+
+                <p class="craft">Textile Weaver</p>
+
+                <p class="location">📍 Ahmedabad, Gujarat</p>
+
+                <a href="artisan.html" class="view-btn">
+                    View Profile
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= WHY CHOOSE MakerHive ================= -->
+
+<section class="features">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <h2>Why Choose MakerHive?</h2>
+
+            <p>
+                We make it easy to discover authentic handmade products while supporting local artisans and preserving traditional craftsmanship.
+            </p>
+
+        </div>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+
+                <div class="feature-icon">🎨</div>
+
+                <h3>Authentic Handmade</h3>
+
+                <p>
+                    Every product is carefully handcrafted by skilled artisans using traditional techniques.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-icon">🤝</div>
+
+                <h3>Support Local Artists</h3>
+
+                <p>
+                    Every purchase directly supports local communities and small businesses across India.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-icon">🚚</div>
+
+                <h3>Fast Delivery</h3>
+
+                <p>
+                    Safe packaging and reliable delivery to ensure your handcrafted products arrive in perfect condition.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-icon">🔒</div>
+
+                <h3>Secure Payments</h3>
+
+                <p>
+                    Shop with confidence using trusted and secure payment methods.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+
+<section class="testimonials">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <h2>What Our Customers Say</h2>
+
+            <p>
+                Hear from customers who love supporting local artisans through MakerHive.
+            </p>
+
+        </div>
+
+        <div class="testimonial-grid">
+
+            <div class="testimonial-card">
+
+                <p class="testimonial-text">
+                    "The handcrafted pottery exceeded my expectations. Beautiful quality and excellent packaging!"
+                </p>
+
+                <h3>Rahul Sharma</h3>
+
+                <span>Delhi</span>
+
+            </div>
+
+            <div class="testimonial-card">
+
+                <p class="testimonial-text">
+                    "I love that every purchase helps local artisans. The shawl I ordered is amazing."
+                </p>
+
+                <h3>Ananya Patel</h3>
+
+                <span>Ahmedabad</span>
+
+            </div>
+
+            <div class="testimonial-card">
+
+                <p class="testimonial-text">
+                    "Fast delivery and genuine handmade products. Highly recommended!"
+                </p>
+
+                <h3>Rohit Kumar</h3>
+
+                <span>Bengaluru</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= NEWSLETTER ================= -->
+
+<section class="newsletter">
+
+    <div class="container newsletter-container">
+
+        <h2>Stay Connected</h2>
+
+        <p>
+            Get updates on new handcrafted collections, artisan stories, and exclusive offers.
+        </p>
+
+        <form class="newsletter-form" id="newsletterForm">
+
+            <input
+                type="email"
+                placeholder="Enter your email address"
+                required>
+
+            <button type="submit">
+                Subscribe
+            </button>
+
+        </form>
+        <p id="newsletterMessage"></p>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="container footer-container">
+
+        <div>
+
+            <h3>MakerHive</h3>
+
+            <p>
+                Connecting local artisans with customers who appreciate authentic handmade craftsmanship.
+            </p>
+
+        </div>
+
+        <div>
+
+            <h4>Quick Links</h4>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="products.html">Products</a></li>
+
+                <li><a href="artisan.html">Artisans</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+        <div>
+
+            <h4>Contact</h4>
+
+            <p>Email: support@MakerHive.com</p>
+
+            <p>Phone: +91 98765 43210</p>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>© 2026 MakerHive. All Rights Reserved.</p>
+
+    </div>
+
+</footer>
+
+<div id="toast">
+    ✅ Product added to cart!
+</div>
+
+<button id="scrollTopBtn" title="Go to top">
+    ↑
+</button>
+    <script src="js/navbar.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

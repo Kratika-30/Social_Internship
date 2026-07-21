@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Products | MakerHive</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#F8F5F0;
+    color:#2d2d2d;
+}
+
+header{
+    background:#214D3A;
+    color:white;
+    padding:20px;
+}
+
+header h1{
+    text-align:center;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+}
+
+.search-container{
+    width:90%;
+    max-width:700px;
+    margin:30px auto 40px;
+}
+
+#productSearch{
+    width:100%;
+    padding:18px 22px;
+    border:2px solid #ddd;
+    border-radius:50px;
+    font-size:18px;
+    outline:none;
+    transition:.3s;
+}
+
+#productSearch:focus{
+    border-color:#214D3A;
+    box-shadow:0 0 10px rgba(33,77,58,.15);
+}
+
+.product-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+}
+
+.product{
+
+    background:white;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.product:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.product img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+}
+
+.product-info{
+
+    padding:20px;
+
+}
+
+.product-info h3{
+
+    margin-bottom:10px;
+
+    color:#214D3A;
+
+}
+
+.price{
+
+    color:#C76A4A;
+
+    font-weight:bold;
+
+    font-size:18px;
+
+    margin:10px 0;
+
+}
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:#214D3A;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}
+
+button:hover{
+
+    background:#C76A4A;
+
+}
+
+footer{
+
+    margin-top:60px;
+
+    background:#214D3A;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Explore Handmade Products</h1>
+
+</header>
+
+<div class="search-container">
+
+    <input
+        type="text"
+        id="productSearch"
+        placeholder="🔍 Search products...">
+
+</div>
+
+
+
+<div class="product-grid" id="products">
+
+<div class="product">
+
+<img src="assets/images/product1.jpg">
+
+<div class="product-info">
+
+<h3>Clay Pot</h3>
+
+<p class="price">₹899</p>
+
+<button
+class="cart-btn"
+data-name="Clay Pot"
+data-price="899"
+data-image="assets/images/product1.jpg">
+
+Add to Cart
+
+</button>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="assets/images/product2.jpg">
+
+<div class="product-info">
+
+<h3>Wooden Bowl</h3>
+
+<p class="price">₹650</p>
+
+<button
+class="cart-btn"
+data-name="Wooden Bowl"
+data-price="650"
+data-image="assets/images/product2.jpg">
+
+Add to Cart
+
+</button>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="assets/images/product3.jpg">
+
+<div class="product-info">
+
+<h3>Traditional Painting</h3>
+
+<p class="price">₹1499</p>
+
+<button
+class="cart-btn"
+data-name="Traditional Painting"
+data-price="1499"
+data-image="assets/images/product3.jpg">
+
+Add to Cart
+
+</button>
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="assets/images/product4.jpg">
+
+<div class="product-info">
+
+<h3>Handwoven Shawl</h3>
+
+<p class="price">₹1250</p>
+
+<button
+class="cart-btn"
+data-name="Handwoven Shawl"
+data-price="1250"
+data-image="assets/images/product4.jpg">
+
+Add to Cart
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 MakerHive
+
+</footer>
+
+
+<div id="toast"></div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

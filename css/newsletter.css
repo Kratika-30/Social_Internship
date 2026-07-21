@@ -1,0 +1,101 @@
+/* ==========================================
+   NEWSLETTER
+========================================== */
+
+.newsletter{
+
+    padding:90px 0;
+
+    background:var(--forest);
+
+    color:white;
+
+}
+
+.newsletter-container{
+
+    text-align:center;
+
+}
+
+.newsletter h2{
+
+    font-family:var(--heading-font);
+
+    margin-bottom:20px;
+
+    font-size:2.5rem;
+
+}
+
+.newsletter p{
+
+    max-width:600px;
+
+    margin:0 auto 35px;
+
+    line-height:1.8;
+
+}
+
+.newsletter-form{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+}
+
+.newsletter-form input{
+
+    width:350px;
+
+    max-width:100%;
+
+    padding:14px 18px;
+
+    border:none;
+
+    border-radius:30px;
+
+    outline:none;
+
+}
+
+.newsletter-form button{
+
+    padding:14px 30px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:var(--terracotta);
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.newsletter-form button:hover{
+
+    background:var(--gold);
+
+}
+
+#newsletterMessage{
+
+    margin-top:20px;
+
+    color:white;
+
+    font-weight:bold;
+
+}

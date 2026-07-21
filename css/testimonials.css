@@ -1,0 +1,87 @@
+/* ==========================================
+   TESTIMONIALS
+========================================== */
+
+.testimonials{
+
+    padding:90px 0;
+
+}
+
+.testimonial-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+.testimonial-card{
+
+    background:#fff;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow-sm);
+
+    transition:.3s;
+
+}
+
+.testimonial-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+.testimonial-text{
+
+    font-style:italic;
+
+    color:#555;
+
+    margin-bottom:25px;
+
+    line-height:1.8;
+
+}
+
+.testimonial-card h3{
+
+    color:var(--forest);
+
+}
+
+.testimonial-card span{
+
+    color:var(--terracotta);
+
+}
+
+@media(max-width:900px){
+
+.testimonial-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:600px){
+
+.testimonial-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}

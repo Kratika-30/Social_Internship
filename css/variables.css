@@ -1,0 +1,57 @@
+/* ==========================================
+   MakerHive Design Variables
+========================================== */
+
+:root{
+
+    /* Colors */
+
+    --cream:#F8F5F0;
+
+    --terracotta:#C76A4A;
+
+    --forest:#214D3A;
+
+    --charcoal:#2F2F2F;
+
+    --gold:#C6A55A;
+
+    --white:#FFFFFF;
+
+    --light:#F2F2F2;
+
+    --border:#E4DED4;
+
+    /* Typography */
+
+    --heading-font:Georgia, serif;
+
+    --body-font:"Segoe UI", Arial, sans-serif;
+
+    /* Container */
+
+    --container-width:1200px;
+
+    /* Radius */
+
+    --radius-sm:8px;
+
+    --radius-md:16px;
+
+    --radius-lg:28px;
+
+    --radius-round:999px;
+
+    /* Shadows */
+
+    --shadow-sm:0 3px 10px rgba(0,0,0,.08);
+
+    --shadow-md:0 10px 30px rgba(0,0,0,.10);
+
+    --shadow-lg:0 25px 50px rgba(0,0,0,.15);
+
+    /* Transition */
+
+    --transition:.35s ease;
+
+}
